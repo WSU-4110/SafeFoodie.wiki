@@ -1,0 +1,1 @@
+Welcome to SafeFoodies Wiki! This is where we'll document our sprints throughout our time working on our project.
