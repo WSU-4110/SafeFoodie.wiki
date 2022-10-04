@@ -15,7 +15,6 @@ Possibility of learning firebase to use as a database. Has user authentication. 
 Team Member breakdown:
 
 Arben & Alfred - login interface 
-
 Luke & Jason - user login/logout  
 Aakash & Savannah - authentication and security
 
