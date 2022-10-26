@@ -26,7 +26,7 @@ Updates:
 * changing into blocs
 * more efficient, more readable
 * Aakash: won't be ironed out til after tomorrow because algo midterm
-* Sav: work with Aakash to finish bloc breakdown and 
+* Sav: work with Aakash to finish bloc breakdown and views
 * Arben: working on formatting and universal look (with Alfred). thinking about transparent illustrations
 * Alfred: working on formatting and universal look (with Arben). making logo to scale with screen
 * Jason: broke up pages from main 
