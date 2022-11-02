@@ -35,7 +35,7 @@ To do:
 * Luke: API's for FDA and location (with Jason)
 
 # Meeting 11/1
-### Accomplishments/Progress Since Last Meeting:
+**Accomplishments/Progress Since Last Meeting:**
 Savannah - Created localizations for language adjustments and debugged views. Also began creation of navigation. Also worked on drafting App logos. 
 Aakash - Nearly done with backend functionality regarding firebase connectivity. Looking promising, Aakash is waiting for savannah to further collaborate and merge their efforts into one. Aakash has been working on firebase authentication for quite some time. 
 Arben - Initialized a proper homepage, currently collaborating with Alfred to implement more user function and navigation to pages across the board.
@@ -43,23 +43,23 @@ Alfred - Collaborated with Arben on front end functionality. Implemented floatin
 Jason - Did not attend today's meeting
 Luke- Did not attend today's meeting
 
-### Setbacks/unexpected circumstances:
+**Setbacks/unexpected circumstances:**
 - Savannah's laptop failing.
 - Collaborated with other backend team members to ensure that her allocated tasks were supported.
 
-### At least three things we need to do:
+**At least three things we need to do:**
 Navigation for views (front end) - Front end team members will continue to initialize further pages in the app, implement navigational functionality, as well as format anything that is necessary/needed to be implemented.
 
 Initializing database - Initialize database in the app. Once complete, this will have SafeFoodie successfully store saved lists.
 
 Marge branch work + Code review - Merging all work across every members branch and pushing it all into the test branch. Following a successful merge, group members will collectively review our code.
 
-### To do:
+**To do:**
 Arben + Alfred: Needs to implement page navigation. Must create more views for all of SafeFoodie’s intended uses/functions. Begin by mapping out pages via a drawn diagram
 Savannah + Aakash: Firebase initialization by Friday 11/4/22
 Jason + Luke: Did not attend meeting. Will be assigned later.
 
-### Temp Check (what's good and what can be improved):
+**Temp Check (what's good and what can be improved):**
 - Needs Improvement:
     - Consistent communication about work being actively done. The group often does work without communicating to other members on exactly what task they are working on and when. General communication doesn’t need to be detailed. For those working in duos: end of work summary will suffice.
 - Good:
