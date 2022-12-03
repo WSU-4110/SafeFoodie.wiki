@@ -9,6 +9,15 @@ Sprint 1:
 * Security
 * Scalability
 
+Retro: 
+Needs Improvement:
+Consistent communication about work being actively done. The group often does work without communicating to other members on exactly what task they are working on and when. General communication doesn’t need to be detailed. For those working in duos: end of work summary will suffice.
+
+Good:
+Examining flutter tutorials and example code has proven to be very helpful for group members.
+Tuesday meetings have been helping bridge communication gaps.
+Accomplishing our goals in a timely fashion.
+
 Sprint 2:
 * Create New List
 * Item Name Input
