@@ -1,4 +1,4 @@
-# Meeting 9/20
+# Meeting 9/13
 Goal: Meet and define what everyone's good at. Identify what language we'd like to learn and create with.
 
 User Stories and tasks:
@@ -37,6 +37,7 @@ Reset password Form
 User logout
 Account Authentication
 Security
+Universal UI
 
 Notes:
 
@@ -71,6 +72,8 @@ Alfred: Lists and searching
 Aakash: Authentication
 - can be implemented
 
+Research among team members to accomplish tasks.
+
 Next Steps:
 - Make sure we have more functionality by Thursday, execute above stuff
 - UML: have it done asap! Due Wednesday
@@ -85,7 +88,7 @@ Meeting Agenda:
 Discussion:
 
 Retro: 
-
+Great job pushing through! I know we
 
 
 Sprint 2:
