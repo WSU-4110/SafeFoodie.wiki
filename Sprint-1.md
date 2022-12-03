@@ -88,9 +88,27 @@ Meeting Agenda:
 Discussion:
 
 Retro: 
-Great job pushing through! I know we
+Needs Improvement:
+Consistent communication about work being actively done. The group often does work without communicating to other members on exactly what task they are working on and when. General communication doesn’t need to be detailed. For those working in duos: end of work summary will suffice.
 
+Good:
+Examining flutter tutorials and example code has proven to be very helpful for group members.
+Tuesday meetings have been helping bridge communication gaps.
+Accomplishing our goals in a timely fashion.
 
 Sprint 2:
+* Create New List
+* Item Name Input
+* Search Function within List
+* Search Function Within All Lists
+* Store Grocery List
+* Search for Nearest Food Locations
+* Display Details on Nearest Locations
 
 Team Member Breakdown:
+Arben - Front end pages as new tools are implemented, research + tutorials
+Alfred - Work with Arben and search function, research + tutorials
+Luke - Work with Jason, research + tutorials
+Jason - Search and display nearest food locations, research + tutorials
+Aakash - Assist with List Storage and item input, research + tutorials
+Savannah - Create and Store List, research + tutorials
