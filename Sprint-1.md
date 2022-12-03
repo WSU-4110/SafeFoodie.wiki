@@ -1,5 +1,34 @@
 # Meeting 9/20
+Goal: Meet and define what everyone's good at. Identify what language we'd like to learn and create with.
+
+User Stories and tasks:
+Research!!!
+Dry run of whatever language chosen.
+
+Notes:
+
+Ideas are flutter, Dart, Java and React.
+
+Team Member breakdown:
+
+Arben - research
+Alfred - research
+Luke - research
+Jason - research
+Aakash - research
+Savannah - research
+
+# Meeting 9/20
 Goal: Set up the User Interface, login interface and figure out a database. Our aim is to be able to demo our login process for our thursday (10/6) lab. 
+
+Sprint 1 Planning: 
+- User Login and Account Creation
+- Reset Password
+- Account Authentication
+- User logout
+- Store User Account Data
+- Security
+- Scalability
 
 User Stories and tasks:
 
@@ -11,16 +40,16 @@ Security
 
 Notes:
 
-Possibility of learning firebase to use as a database. Has user authentication. Remember that we're all still figuring out flutter so please be patient. Remember to do small push and pulls.
+Possibility of learning firebase to use as a database. Has user authentication. Remember that we're all still figuring out flutter so please be patient. Remember to do small push and pulls. Please keep in mind that we will most likely be dedicating TONS of time to research as we try to implement these features. Share anything you find that could be helpful to others or may help others understand your code.
 
 Team Member breakdown:
 
-Arben - user activity
-Alfred - login interface
-Luke - login
-Jason - logout  
-Aakash - authentication 
-Savannah - security
+Arben - user activity, research + tutorials
+Alfred - login interface, research + tutorials
+Luke - login, research + tutorials
+Jason - logout, research + tutorials
+Aakash - authentication, research + tutorials
+Savannah - security, research + tutorials
 
 # Meeting 9/27
 Meeting Agenda:
@@ -47,3 +76,18 @@ Next Steps:
 - UML: have it done asap! Due Wednesday
 - Good luck on OS exam!!
 
+# Meeting 10/4
+Meeting Agenda:
+- Sprint 1 retro
+- Sprint 2 planning
+- assignments
+
+Discussion:
+
+Retro: 
+
+
+
+Sprint 2:
+
+Team Member Breakdown:
