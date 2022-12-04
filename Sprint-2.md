@@ -22,9 +22,10 @@ Universal reminders:
 * Database should be hooked up by thursday
 * algorithm midterm - be aware for work time
 
-# Meeting 10/27
+# Meeting 10/18
 Quick touch point meeting, all systems go.
 - auth, views, layout achieved
+- good luck on midterms!!! 
 
 To do:
 * Aakash: work on view pages and blocs (with Sav)
@@ -33,6 +34,18 @@ To do:
 * Alfred: Front End (with Arben)
 * Jason: Stateless -> Stateful widgets (with Luke)
 * Luke: API's for FDA and location (with Jason)
+
+# Meeting 10/27: 
+Updates:
+- hope midterms went ok for everyone!
+- Aakash out sick
+- BIG bug with code, need to overhaul whole project. 
+
+To do:
+Everyone: Add sections you worked on into new flutter project. Work together to make sure everything works. Database will need to start from scratch.
+
+Notes:
+- Stay in touch!! I know this is incredibly stressful but we can get through it.
 
 # Meeting 11/1
 **Accomplishments/Progress Since Last Meeting:**
