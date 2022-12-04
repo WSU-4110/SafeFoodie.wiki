@@ -10,13 +10,10 @@ Sprint 1:
 * Scalability
 
 Retro: 
-Needs Improvement:
-Consistent communication about work being actively done. The group often does work without communicating to other members on exactly what task they are working on and when. General communication doesn’t need to be detailed. For those working in duos: end of work summary will suffice.
+Needs Improvement: Alert others if there's an advanced problem that may affect others work. Ask for help if you need it! Try setting aside consistent blocks of time for you to work and stick to it.
 
-Good:
-Examining flutter tutorials and example code has proven to be very helpful for group members.
-Tuesday meetings have been helping bridge communication gaps.
-Accomplishing our goals in a timely fashion.
+Good: Flutter and Firebase tutorials and example code has proven to be very helpful for group members. Accomplishing our goals in a timely fashion. Working together to achieve different goals and communication.
+
 
 Sprint 2:
 * Create New List
@@ -27,6 +24,15 @@ Sprint 2:
 * Search for Nearest Food Locations
 * Display Details on Nearest Locations
 
+Retro: 
+Needs Improvement:
+Consistent communication about work being actively done. The group often does work without communicating to other members on exactly what task they are working on and when. General communication doesn’t need to be detailed. For those working in duos: end of work summary will suffice.
+
+Good:
+Examining flutter tutorials and example code has proven to be very helpful for group members.
+Tuesday meetings have been helping bridge communication gaps.
+Accomplishing our goals in a timely fashion.
+
 Sprint 3:
 * Label as Perishable or Non-Perishable
 * View Past Grocery Lists
@@ -36,4 +42,4 @@ Sprint 3:
 * Display Food Tips Page
 * Performance
 * Maintainability
-* Compatability
+* Compatibility
