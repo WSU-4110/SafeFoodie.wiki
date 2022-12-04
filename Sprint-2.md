@@ -1,4 +1,4 @@
-# Meeting 10/15: 
+# Meeting 10/11: 
 Updates:
 * changing into blocs
 * more efficient, more readable
@@ -59,12 +59,23 @@ Arben + Alfred: Needs to implement page navigation. Must create more views for a
 Savannah + Aakash: Firebase initialization by Friday 11/4/22
 Jason + Luke: Did not attend meeting. Will be assigned later.
 
-**Temp Check (what's good and what can be improved):**
-- Needs Improvement:
+**Retro:**
+Needs Improvement:
     - Consistent communication about work being actively done. The group often does work without communicating to other members on exactly what task they are working on and when. General communication doesn’t need to be detailed. For those working in duos: end of work summary will suffice.
-- Good:
+Good:
     - Examining flutter tutorials and example code has proven to be very helpful for group members.
     - Tuesday meetings have been helping bridge communication gaps
+
+**Sprint 3:**
+* Label as Perishable or Non-Perishable
+* View Past Grocery Lists
+* Prompt Expiration Date
+* Notification for Expiry
+* Notification for Food Safety Notices
+* Display Food Tips Page
+* Performance
+* Maintainability
+* Compatibility
 
 # Meeting 11/15
 So far so good. Have things working again and nice layout. Need more functionality before Thursday.
