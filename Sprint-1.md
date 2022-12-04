@@ -88,13 +88,14 @@ Meeting Agenda:
 Discussion:
 
 Retro: 
+
 Needs Improvement:
 Alert others if there's an advanced problem that may affect others work. Ask for help if you need it! Try setting aside consistent blocks of time for you to work and stick to it.
 
 Good:
 Flutter and Firebase tutorials and example code has proven to be very helpful for group members.
 Accomplishing our goals in a timely fashion.
-Working together to achieve different goals and communitcation.
+Working together to achieve different goals and communication.
 
 Sprint 2:
 * Create New List
