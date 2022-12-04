@@ -89,12 +89,12 @@ Discussion:
 
 Retro: 
 Needs Improvement:
-Consistent communication about work being actively done. The group often does work without communicating to other members on exactly what task they are working on and when. General communication doesn’t need to be detailed. For those working in duos: end of work summary will suffice.
+Alert others if there's an advanced problem that may affect others work. Ask for help if you need it! Try setting aside consistent blocks of time for you to work and stick to it.
 
 Good:
-Examining flutter tutorials and example code has proven to be very helpful for group members.
-Tuesday meetings have been helping bridge communication gaps.
+Flutter and Firebase tutorials and example code has proven to be very helpful for group members.
 Accomplishing our goals in a timely fashion.
+Working together to achieve different goals and communitcation.
 
 Sprint 2:
 * Create New List
