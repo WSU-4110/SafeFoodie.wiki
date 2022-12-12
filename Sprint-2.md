@@ -49,10 +49,10 @@ Notes:
 
 # Meeting 11/1
 **Accomplishments/Progress Since Last Meeting:**
-Savannah - Created localizations for language adjustments and debugged views. Also began creation of navigation. Also worked on drafting App logos. 
-Aakash - Nearly done with backend functionality regarding firebase connectivity. Looking promising, Aakash is waiting for savannah to further collaborate and merge their efforts into one. Aakash has been working on firebase authentication for quite some time. 
-Arben - Initialized a proper homepage, currently collaborating with Alfred to implement more user function and navigation to pages across the board.
-Alfred - Collaborated with Arben on front end functionality. Implemented floating action button to main page as well as assisted in navigation across multiple initialized pages.
+Savannah - Created localizations for language adjustments and debugged views. Also began creation of navigation. Also worked on drafting App logos.  Code Review!
+Aakash - Nearly done with backend functionality regarding firebase connectivity. Looking promising, Aakash is waiting for savannah to further collaborate and merge their efforts into one. Aakash has been working on firebase authentication for quite some time.  Code Review!
+Arben - Initialized a proper homepage, currently collaborating with Alfred to implement more user function and navigation to pages across the board. Code Review!
+Alfred - Collaborated with Arben on front end functionality. Implemented floating action button to main page as well as assisted in navigation across multiple initialized pages.  Code Review!
 Jason - Did not attend today's meeting
 Luke- Did not attend today's meeting
 
@@ -68,9 +68,9 @@ Initializing database - Initialize database in the app. Once complete, this will
 Marge branch work + Code review - Merging all work across every members branch and pushing it all into the test branch. Following a successful merge, group members will collectively review our code.
 
 **To do:**
-Arben + Alfred: Needs to implement page navigation. Must create more views for all of SafeFoodie’s intended uses/functions. Begin by mapping out pages via a drawn diagram
-Savannah + Aakash: Firebase initialization by Friday 11/4/22
-Jason + Luke: Did not attend meeting. Will be assigned later.
+Arben + Alfred: Needs to implement page navigation. Must create more views for all of SafeFoodie’s intended uses/functions. Begin by mapping out pages via a drawn diagram, Code Review!
+Savannah + Aakash: Firebase initialization by Friday 11/4/22. Code Review!
+Jason + Luke: Did not attend meeting. Will be assigned later. Code Review!
 
 **Retro:**
 Needs Improvement:
